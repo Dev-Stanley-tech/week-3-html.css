@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Box Model Example</title>
+  <style>
+    /* Element Selector */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f9f9f9;
+      line-height: 1.6;
+    }
+
+    /* ID Selector */
+    #header {
+      background-color: #4CAF50;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      border-bottom: 4px solid #388E3C;
+    }
+
+    /* Class Selector */
+    .container {
+      width: 80%;
+      margin: 20px auto;
+      padding: 20px;
+      background: white;
+      border: 2px solid #ddd;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    /* Group Selector */
+    h2, p {
+      margin-bottom: 15px;
+    }
+
+    /* Box Model Demonstration */
+    .box {
+      width: 200px;
+      height: 120px;
+      margin: 20px;
+      padding: 15px;
+      border: 3px solid #2196F3;
+      background-color: #E3F2FD;
+      display: inline-block;
+      vertical-align: top;
+    }
+
+    /* Styling links */
+    a {
+      color: #4CAF50;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header Section -->
+  <div id="header">
+    <h1>CSS Box Model & Styling Demo</h1>
+  </div>
+
+  <!-- Main Container -->
+  <div class="container">
+    <h2>Welcome!</h2>
+    <p>This page demonstrates the proper use of <b>CSS selectors</b>, the <b>box model</b>, and consistent styling.</p>
+
+    <!-- Boxes to show Box Model -->
+    <div class="box">Content Box</div>
+    <div class="box">Another Box</div>
+    <div class="box">Box Model Example</div>
+
+    <p>Learn more about CSS at <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">MDN Docs</a>.</p>
+  </div>
+
+</body>
+</html>
